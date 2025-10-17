@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="primary_bg">
+        <item name="android:background">@color/color2</item>
+        <item name="android:textColorPrimary">@color/white</item>
+    </style>
+
+    <style name="style_bg">
+        <item name="android:background">@drawable/appbar_bg</item>
+    </style>
+
+    <style name="btn_bg">
+        <item name="android:background">@drawable/btn_bg</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="search_style">
+        <item name="android:background">@drawable/search_bg</item>
+        <item name="android:textColorHint">#636363</item>
+        <item name="android:drawableLeft">@drawable/baseline_search_24</item>
+    </style>
+
+</resources>

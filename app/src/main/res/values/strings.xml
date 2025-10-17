@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Jober</string>
+    <string name="lorem">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.</string>
+    <string name="username">نام کاربری</string>
+    <string name="password">رمز</string>
+    <string name="confpassword">تایید رمز</string>
+    <string name="createAcc"><u>اکانت</u> ندارید؟</string>
+    <string name="lgnAcc"><u>اکانت</u> دارید؟</string>
+    <string name="slogan">تو فقط انتخاب کن!</string>
+
+    <!-- to toggle the open close button of the navigation drawer -->
+    <string name="nav_open">Open</string>
+    <string name="nav_close">Close</string>
+
+</resources>
